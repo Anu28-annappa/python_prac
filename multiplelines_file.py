@@ -1,0 +1,5 @@
+f=open("data.txt","w")
+f.write('\nApple')
+f.write('\nBanana')
+f.write('\ncherry')
+f.close()
